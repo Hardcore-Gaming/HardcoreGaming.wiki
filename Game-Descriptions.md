@@ -1,0 +1,1 @@
+Shows games creating and little information about each game.
